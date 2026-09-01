@@ -4,5 +4,5 @@ Architecture Decision Records
 
 | ADR | Decision | Status |
 | --- | --- | --- |
-| [[ADR‐001 Backend‐AI WebSocket\|ADR-001 Backend-AI 실시간 전사 통신에 WebSocket 사용]] | WebSocket | Accepted |
+| [[ADR-001 Backend-AI 실시간 전사 통신에 WebSocket 사용\|ADR‐001 Backend‐AI WebSocket]] | WebSocket | Accepted |
 | ADR-002 | - | - |
