@@ -38,6 +38,7 @@ Meety의 회의방 QnA는 한 사용자가 질문하면 챗봇 답변을 현재 
 - AI 서버는 별도 job 상태 저장, callback, polling API가 필요 없다.
 - 백엔드 worker가 결과를 받은 즉시 DB에 저장할 수 있다.
 - 짧고 완료 시간이 예측 가능한 모델 호출에 적합하다.
+
 **단점**
 - LLM 완료까지 backend worker의 HTTP 연결을 유지한다.
 - AI 처리 시간이 길거나 변동이 크면 internal gateway와 client timeout 정책을 맞춰야 한다.
