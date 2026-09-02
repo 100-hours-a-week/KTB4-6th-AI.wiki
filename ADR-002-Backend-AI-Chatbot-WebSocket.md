@@ -47,6 +47,7 @@ Meety의 회의방 QnA는 한 사용자가 질문하면 챗봇 답변을 현재 
 ### 2. 백엔드가 `POST /chat`을 호출하고 AI 서버가 HTTP `202 Accepted`로 job 접수
 
 AI 서버가 `ai_request_id`를 job으로 접수해 `202 Accepted`를 반환한다. 완료 결과는 AI 서버가 백엔드 callback endpoint로 push하거나, 백엔드가 AI 서버 job 상태 endpoint를 polling한다.
+
 **장점**
 - 긴 모델 작업을 HTTP 연결과 분리한다.
 - AI 서버가 작업 queue, 제한, 재시도를 독립적으로 관리할 수 있다.
@@ -60,6 +61,7 @@ AI 서버가 `ai_request_id`를 job으로 접수해 `202 Accepted`를 반환한�
 ### 3. 기존 백엔드-AI 서버 WebSocket에서 `chat.request`/`chat.completed` 이벤트 교환
 
 백엔드는 회의별 AI 서버 WebSocket에서 전사 PCM 이벤트와 별도로 `chat.request`를 보낸다. AI 서버는 접수 ack와 LLM 완료 결과를 같은 WebSocket으로 비동기 전송한다.
+
 **장점**
 - 이미 존재하는 장기 양방향 연결을 재사용한다.
 - HTTP 연결을 LLM 생성 완료까지 유지하지 않는다.
