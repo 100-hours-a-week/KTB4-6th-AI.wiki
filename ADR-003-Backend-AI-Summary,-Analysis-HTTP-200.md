@@ -70,6 +70,7 @@ Backend ── GET /ai-jobs/{id} ──► AI Server
 - backend worker와 AI 서버 사이의 HTTP 연결을 장시간 유지하지 않는다.
 - AI 서버가 모델별 queue, 동시성, rate limit, 우선순위와 retry를 중앙에서 제어할 수 있다.
 - 모델 처리 worker를 AI 서버 중심으로 독립 확장하기 쉽다.
+
 **단점**
 - AI 서버에 durable queue와 job 상태 저장소가 추가된다.
 - callback 방식은 백엔드 수신 endpoint, 서비스 간 인증, 재시도, 중복 event 처리가 필요하다.
