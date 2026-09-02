@@ -5,4 +5,6 @@ Architecture Decision Records
 | ADR | Decision | Status |
 | --- | --- | --- |
 | [[ADR-001 Backend-AI 실시간 전사 통신에 WebSocket 사용\|ADR‐001 Backend‐AI Live Transcript WebSocket]] | WebSocket | Accepted |
-| ADR-002 | - | - |
+| [[ADR-002 Backend-AI 실시간 회의 챗봇 통신에 WebSocket 사용\|ADR-002 Backend-AI Chatbot WebSocket]] | WebSocket | Proposed |
+| [[ADR-003 요약, 분석 작업의 Backend-AI 서버 통신에 동기 HTTP 응답 사용\|ADR-003 Backend-AI Summary, Analysis HTTP 200]] | - | - |
+| ADR-004 | - | - |
