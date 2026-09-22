@@ -12,3 +12,6 @@ Welcome to the KTB4-6th-AI wiki!
 | [[ADR-004 AI 서비스를 실시간·회의 분석·GPU 추론 단위로 분리\|ADR-004 AI Service Deployment Boundaries]] | Accepted |
 | ADR-005 | - |
 
+## PL Meeting
+
+[[260923 PL]]
