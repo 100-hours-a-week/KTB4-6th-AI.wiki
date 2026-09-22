@@ -14,4 +14,4 @@ Welcome to the KTB4-6th-AI wiki!
 
 ## PL Meeting
 
-[[260923 PL]]
+- [[2026-09-23 PL]]
