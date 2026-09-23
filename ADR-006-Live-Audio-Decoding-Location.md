@@ -11,7 +11,7 @@ Accepted
 녹음 담당자의 브라우저는 MediaRecorder로 회의 음성을 녹음하고, BE를 거쳐 실시간 AI로 전달한다.  
 브라우저마다 다른 녹음 형식을 사용한다. Chromium 계열(Chrome, Edge, Whale)은 WebM+Opus를, Safari(iOS)는 MP4+AAC를 사용한다.
 
-실시간 AI는 받은 음성을 외부 STT로 전사한다. [[ADR-005-STT-Provider-Speechmatics|ADR-0005]]에서 선택한 Speechmatics Enhanced realtime은 raw PCM을 받을 수 있다. 따라서 압축 음성을 STT에 그대로 전달할 수 없고, 전체 프로세스 중 한 곳에서 PCM으로 변환할 필요가 있다.
+실시간 AI는 받은 음성을 외부 STT로 전사한다. [[ADR-0005|ADR-005-STT-Provider-Speechmatics]]에서 선택한 Speechmatics Enhanced realtime은 raw PCM을 받을 수 있다. 따라서 압축 음성을 STT에 그대로 전달할 수 없고, 전체 프로세스 중 한 곳에서 PCM으로 변환할 필요가 있다.
 
 ```text
 Recorder Browser ──▶ BE ──▶ 실시간 AI ──▶ External STT
@@ -25,7 +25,7 @@ Recorder Browser ──▶ BE ──▶ 실시간 AI ──▶ External STT
 
 - **BE가 음성 내용을 다루지 않게 할 수 있는가?** BE는 음성을 전달만 하고 음성 처리는 AI가 맡는다.
 - **녹음이 끝나기 전에 PCM을 얻을 수 있는가?** 회의 종료 후가 아닌, 회의 진행 중에 전사를 제공하기 위해 녹음이 진행 중인 상황에서도 실시간 PCM 변환이 가능해야 한다.
-- **STT 공급자와 입력 규격의 영향을 AI 서버에 한정할 수 있는가?** [[ADR-005-STT-Provider-Speechmatics|ADR-0005]]에서 Speechmatics를 선택했지만, 비용·rate limit·부가기능에 따라 공급자를 다시 선택할 수 있다. 공급자마다 요구하는 입력 규격이 다르므로 그 영향은 AI 서버에만 둔다.
+- **STT 공급자와 입력 규격의 영향을 AI 서버에 한정할 수 있는가?** [[ADR-0005|ADR-005-STT-Provider-Speechmatics]]에서 Speechmatics를 선택했지만, 비용·rate limit·부가기능에 따라 공급자를 다시 선택할 수 있다. 공급자마다 요구하는 입력 규격이 다르므로 그 영향은 AI 서버에만 둔다.
 - **브라우저별 코덱 차이를 한 곳에서 대응할 수 있는가?** 입력 형식이 늘거나 바뀌어도 한 곳만 대응한다.
 - **브라우저–BE 구간의 전송량을 줄일 수 있는가?** 녹음 담당자의 네트워크 사용량을 줄이기 위해 압축 음성으로 전송한다.
 

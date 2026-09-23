@@ -8,7 +8,7 @@ Accepted
 
 ## Context
 
-[[ADR-006-Live-Audio-Decoding-Location|ADR-0006]]에 따라 실시간 AI는 BE가 전달한 압축 음성(WebM+Opus, 조각 MP4+AAC)을 16 kHz·mono·signed 16-bit little-endian PCM으로 변환한다. 이 ADR은 그 변환에 사용할 도구를 결정한다.
+[[ADR-0006|ADR-006-Live-Audio-Decoding-Location]]에 따라 실시간 AI는 BE가 전달한 압축 음성(WebM+Opus, 조각 MP4+AAC)을 16 kHz·mono·signed 16-bit little-endian PCM으로 변환한다. 이 ADR은 그 변환에 사용할 도구를 결정한다.
 
 녹음 음성은 한 번에 완성된 파일로 오지 않는다. 녹음 세션 동안 WebSocket으로 청크가 계속 들어오고, 실시간 AI 서버는 녹음이 끝나기 전에 PCM을 STT에 실시간으로 넘겨야 한다. 실시간 AI 서버는 여러 녹음 세션을 한 프로세스에서 동시에 처리한다.
 
