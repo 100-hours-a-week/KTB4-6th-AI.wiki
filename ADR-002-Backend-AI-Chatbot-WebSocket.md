@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted
+Superseded by [ADR-0010](https://github.com/100-hours-a-week/KTB4-6th-AI/wiki/ADR-010-Backend-AI-Chatbot-HTTP-200)
 
 ---
 ## Context
